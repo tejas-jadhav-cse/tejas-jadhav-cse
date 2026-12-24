@@ -1,65 +1,16 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1xDaXNRS6zbpDSagm-be86aT3FEwgC73n" alt="MasterHead Banner" width="100%" />
-</p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./readme/1-hello-phone.svg"><img src="./readme/1-hello.svg" alt="Tejas Jadhav, Nashik. All systems, mostly normal. I was the shy one until somebody opened a door for me in college. Now I open them for other people. How I work: listen, design, code, find the money, fill the room, lock up, then ELRON." width="100%" align="top"></picture><picture><source media="(max-width: 600px)" srcset="./readme/2-settings-phone.svg"><img src="./readme/2-settings.svg" alt="Runs on biryani. Settings: listening is on, crazy ideas are on, sharing chocolate switches itself off. A chart of how much I talk, by minute: almost nothing until minute ten." width="100%" align="top"></picture><picture><source media="(max-width: 600px)" srcset="./readme/3-months-phone.svg"><img src="./readme/3-months.svg" alt="42 months of me, from July 2023 to December 2026: Sandip University, SECT India, Civora Nexus, Udaan Sathi, ELRON, security and ERP team." width="100%" align="top"></picture><picture><source media="(max-width: 600px)" srcset="./readme/4-numbers-phone.svg"><img src="./readme/4-numbers.svg" alt="A student in Pune: He mentored us at the NASA hackathon! 4,000+ people in SECT India. 8 lakh rupees in sponsorships. Usability from 62 to 85 at Civora Nexus." width="100%" align="top"></picture><picture><source media="(max-width: 600px)" srcset="./readme/5-your-turn-phone.svg"><img src="./readme/5-your-turn.svg" alt="Plugged in: Python, JavaScript, React, Node.js, MySQL, Firebase, Docker, Figma, a stove. Your turn. I am listening." width="100%" align="top"></picture><a href="mailto:tejas.jadhav.cse@gmail.com"><picture><source media="(max-width: 600px)" srcset="./readme/go-email-phone.svg"><img src="./readme/go-email.svg" alt="Tell me things" width="50%" align="top"></picture></a><a href="https://calendar.app.google/UKyvCzWZzJQ7rXYeA"><picture><source media="(max-width: 600px)" srcset="./readme/go-call-phone.svg"><img src="./readme/go-call.svg" alt="Talk on a call" width="50%" align="top"></picture></a><a href="https://www.linkedin.com/in/jadhavtejas"><picture><source media="(max-width: 600px)" srcset="./readme/go-linkedin-phone.svg"><img src="./readme/go-linkedin.svg" alt="LinkedIn" width="50%" align="top"></picture></a><a href="https://x.com/TejasCse"><picture><source media="(max-width: 600px)" srcset="./readme/go-x-phone.svg"><img src="./readme/go-x.svg" alt="X" width="50%" align="top"></picture></a></p>
 
-<h1 align="center">Hi 👋, I'm Tejas Jadhav</h1>
-<h3 align="center">
-  Building SECT Global | Lead @ SECT: Open Source Club | Tech & GTM Consultant for Startups | Scaling Innovation via Open Source |
-  Ex-Intern @ Vodafone-Idea & EventBeep | SIH’22 Winner
-</h3>
+<details><summary>Same thing, in plain words</summary>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tejas-jadhav-cse&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+I'm Tejas Jadhav, a designer, developer and host from Nashik. I listen first.
 
----
+- **ELRON:** hackathons and events in one place. Free for life, and organisers keep their own data. I'm building it now.
+- **SECT India:** a community of 4,000+ people. I founded it in August 2024.
+- **Udaan Sathi:** Head of Product Design. 30+ interviews, new users up 30% in the first month.
+- **Civora Nexus:** 20+ mockups into React. Usability from 62 to 85.
+- **Sandip University:** cyber security analyst intern, and on the ERP team. B.Tech, Computer Science, 2023 to 2027.
+- **Events:** 20 hosted, ₹8 lakh raised in sponsorships. Mentor and judge at the NASA hackathon.
 
-### About Me
-- 🔭 Currently building [Startup Showcase Web Platform](https://tejas-jadhav-cse.github.io/Startup-Showcase-Web/)
-- 🌱 Exploring **AI/ML**, **Software Development Life Cycle (SDLC)**, **Agile**, and **Design Thinking**
-- 👨‍💻 My all Recent projects are on [GitHub](https://github.com/tejas-jadhav-cse)
-- 📝 I share articles and tech updates on [LinkedIn](https://linkedin.com/in/jadhavtejas)
-- 💬 Ask me about anything tech, open-source, or community!
-- 📫 Reach me at **tejas.jadhav.cse@gmail.com**
+[Email](mailto:tejas.jadhav.cse@gmail.com) · [Calendar](https://calendar.app.google/UKyvCzWZzJQ7rXYeA) · [LinkedIn](https://www.linkedin.com/in/jadhavtejas) · [X](https://x.com/TejasCse)
 
----
-
-### Connect with Me:
-<p align="left">
-  <a href="https://linkedin.com/in/jadhavtejas" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-</p>
-
----
-
-### 🛠️ Languages & Tools:
-<p align="left">
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" /></a>
-</p>
-
----
-
-### 📌 Featured Projects
-- 🚀 [Startup Showcase Web](https://github.com/tejas-jadhav-cse/Startup-Showcase-Web)
-- 🤖 [AI Agent with GPT-4o]
-
----
-
-### GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tejas-jadhav-cse&show_icons=true&theme=github-dark-blue" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tejas-jadhav-cse&theme=github-dark-blue" alt="GitHub Streak Stats" />
-</p>
+</details>
